@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Creative Studio | Bootstrap Website</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    body { background-color: #f8f9fa; }
+    .hero { background: #eaf2ff; }
+    .card-img-top { height: 210px; object-fit: cover; }
+    footer a { text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">Creative Studio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+        data-bs-target="#mainNavbar" aria-controls="mainNavbar"
+        aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button"
+              data-bs-toggle="dropdown" aria-expanded="false">More</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#services">Our Work</a></li>
+              <li><a class="dropdown-item" href="#contact">About Us</a></li>
+              <li><a class="dropdown-item" href="#project">projects</a></li>
+              <li><a class="dropdown-item" href="#awards">Awards</a></li>
+            </ul>
+          </li>
+        </ul>
+
+        <form class="d-flex" role="search">
+          <input class="form-control form-control-sm me-2" type="search" placeholder="Search" aria-label="Search">
+          <button class="btn btn-outline-light btn-sm" type="submit">
+            <i class="bi bi-search"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header / Intro -->
+  <header class="hero py-5" id="home">
+    <div class="container text-center py-3">
+      <h1 class="display-5 fw-bold text-dark">Welcome to Creative Studio</h1>
+      <p class="lead text-secondary mb-4">
+        Simple ideas, creative designs, and smart digital solutions for your business.
+      </p>
+      <a href="#services" class="btn btn-primary">
+        Explore Services <i class="bi bi-arrow-right"></i>
+      </a>
+    </div>
+  </header>
+
+  <!-- Three Responsive Cards -->
+  <main class="container py-5" id="services">
+    <div class="text-center mb-4">
+      <h2 class="fw-bold">Our Services</h2>
+      <p class="text-secondary">What we can do to help your business grow.</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="images/web-design.svg" class="card-img-top" alt="Website design illustration">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Web Design</h5>
+            <p class="card-text text-secondary">We create clean and responsive websites that work on mobile, tablet, and desktop.</p>
+            <a href="#contact" class="btn btn-primary">
+              Learn More <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="images/photography.svg" class="card-img-top" alt="Creative photography illustration">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Photography</h5>
+            <p class="card-text text-secondary">We capture clear and attractive photos for products, events, and social media.</p>
+            <a href="#contact" class="btn btn-primary">
+              Learn More <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="images/marketing.svg" class="card-img-top" alt="Digital marketing growth illustration">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Digital Marketing</h5>
+            <p class="card-text text-secondary">We help brands reach more people through social media and online campaigns.</p>
+            <a href="#contact" class="btn btn-primary">
+              Learn More <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white py-4" id="contact">
+    <div class="container">
+      <div class="row g-3">
+        <div class="col-md-6">
+          <h5 class="fw-bold">Creative Studio</h5>
+          <p class="text-white-50 mb-0">Creative services to help your ideas reach the world.</p>
+        </div>
+        <div class="col-md-3">
+          <h6 class="fw-bold">Contact</h6>
+          <p class="text-white-50 mb-1"><i class="bi bi-envelope"></i> saadIqbal07777@gmail.com</p>
+          <p class="text-white-50 mb-0"><i class="bi bi-telephone"></i> +92 300 1234567</p>
+        </div>
+        <div class="col-md-3">
+          <h6 class="fw-bold">Follow Us</h6>
+          <a class="text-white me-3 fs-4" href="https://facebook.com" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a class="text-white me-3 fs-4" href="https://linkedin.com" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a class="text-white fs-4" href="https://instagram.com" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+      <hr class="border-secondary">
+      <p class="text-center text-white-50 small mb-0">&copy; 2026 Creative Studio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JavaScript (required for navbar toggle and dropdown) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
